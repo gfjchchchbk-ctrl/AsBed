@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "bedas",
+  "version": "${version}",
+  "name": "BedAS",
+  "description": "Meteor Client addon with BedAuraAS and TleAS modules.",
+  "authors": ["BedAS"],
+  "environment": "client",
+  "entrypoints": {
+    "meteor": ["com.bedas.addon.BedASAddon"]
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": "1.21.10",
+    "fabricloader": ">=0.17.0",
+    "meteor-client": "*"
+  }
+}
